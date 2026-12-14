@@ -1,0 +1,6 @@
+{
+  "name": "Study Buddy",
+  "description": "Turn your class notes or PDFs into key topics, a quick summary, flashcards, a practice quiz, and a personalized revision plan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

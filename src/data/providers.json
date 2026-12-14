@@ -1,0 +1,1014 @@
+[
+  {
+    "id": "google-gemini",
+    "order": 1,
+    "name": "Google Gemini",
+    "apiStyle": "gemini",
+    "baseUrl": "/api/gemini",
+    "keyPageUrl": "https://aistudio.google.com/app/apikey",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "gemini-4-hydrogen",
+      "gemini-4-neon",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-3.8-flash",
+      "gemini-3.7-flash",
+      "gemini-3.6-flash",
+      "gemini-3.5-flash",
+      "gemini-3.5-flash-lite",
+      "gemini-3.1-flash-lite",
+      "gemini-3.1-pro-preview",
+      "gemini-flash-latest",
+      "gemini-flash-lite-latest",
+      "gemini-pro-latest"
+    ],
+    "extraFields": [],
+    "serverManaged": true,
+    "corsFriendly": true,
+    "notes": "Connected automatically on the server. You can also paste your own Gemini API key to use it instead of the shared server key."
+  },
+  {
+    "id": "openai",
+    "order": 2,
+    "name": "OpenAI",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.openai.com/v1",
+    "keyPageUrl": "https://platform.openai.com/api-keys",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "gpt-4o-mini",
+      "gpt-4o",
+      "gpt-4.1-mini",
+      "gpt-4.1",
+      "gpt-4.1-nano",
+      "o4-mini",
+      "o3-mini",
+      "o3",
+      "gpt-5",
+      "gpt-5-mini",
+      "gpt-5-nano",
+      "gpt-4-turbo"
+    ],
+    "extraFields": [],
+    "corsFriendly": true
+  },
+  {
+    "id": "anthropic",
+    "order": 3,
+    "name": "Anthropic",
+    "apiStyle": "anthropic",
+    "baseUrl": "https://api.anthropic.com/v1",
+    "keyPageUrl": "https://console.anthropic.com/settings/keys",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "claude-sonnet-4-5",
+      "claude-haiku-4-5",
+      "claude-opus-4-5",
+      "claude-sonnet-4-0",
+      "claude-3-7-sonnet-latest",
+      "claude-3-5-sonnet-latest",
+      "claude-3-5-haiku-latest"
+    ],
+    "extraFields": [],
+    "corsFriendly": true
+  },
+  {
+    "id": "openrouter",
+    "order": 4,
+    "name": "OpenRouter",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://openrouter.ai/api/v1",
+    "keyPageUrl": "https://openrouter.ai/keys",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "google/gemini-2.5-flash",
+      "openai/gpt-4o-mini",
+      "anthropic/claude-sonnet-4.5",
+      "deepseek/deepseek-chat",
+      "meta-llama/llama-3.3-70b-instruct",
+      "qwen/qwen-2.5-72b-instruct",
+      "mistralai/mistral-small-3.1-24b-instruct",
+      "openrouter/auto"
+    ],
+    "extraFields": [],
+    "corsFriendly": true,
+    "notes": "Gives you access to many AI brains with one key and works directly in your browser."
+  },
+  {
+    "id": "groq",
+    "order": 5,
+    "name": "Groq",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.groq.com/openai/v1",
+    "keyPageUrl": "https://console.groq.com/keys",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "llama-3.3-70b-versatile",
+      "llama-3.1-8b-instant",
+      "meta-llama/llama-4-scout-17b-16e-instruct",
+      "meta-llama/llama-4-maverick-17b-128e-instruct",
+      "qwen/qwen3-32b",
+      "deepseek-r1-distill-llama-70b",
+      "gemma2-9b-it",
+      "mixtral-8x7b-32768"
+    ],
+    "extraFields": [],
+    "corsFriendly": true
+  },
+  {
+    "id": "together",
+    "order": 6,
+    "name": "Together AI",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.together.xyz/v1",
+    "keyPageUrl": "https://api.together.ai/settings/api-keys",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+      "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "Qwen/Qwen2.5-72B-Instruct-Turbo",
+      "deepseek-ai/DeepSeek-V3",
+      "deepseek-ai/DeepSeek-R1",
+      "mistralai/Mixtral-8x7B-Instruct-v0.1"
+    ],
+    "extraFields": [],
+    "corsFriendly": true
+  },
+  {
+    "id": "fireworks",
+    "order": 7,
+    "name": "Fireworks AI",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.fireworks.ai/inference/v1",
+    "keyPageUrl": "https://fireworks.ai/account/api-keys",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "accounts/fireworks/models/llama-v3p3-70b-instruct",
+      "accounts/fireworks/models/deepseek-v3",
+      "accounts/fireworks/models/deepseek-r1",
+      "accounts/fireworks/models/qwen2p5-72b-instruct",
+      "accounts/fireworks/models/mixtral-8x22b-instruct"
+    ],
+    "extraFields": [],
+    "corsFriendly": true
+  },
+  {
+    "id": "mistral",
+    "order": 8,
+    "name": "Mistral AI",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.mistral.ai/v1",
+    "keyPageUrl": "https://console.mistral.ai/api-keys",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "mistral-small-latest",
+      "mistral-medium-latest",
+      "mistral-large-latest",
+      "ministral-8b-latest",
+      "ministral-3b-latest",
+      "open-mistral-nemo",
+      "pixtral-large-latest",
+      "codestral-latest"
+    ],
+    "extraFields": [],
+    "corsFriendly": true
+  },
+  {
+    "id": "deepseek",
+    "order": 9,
+    "name": "DeepSeek",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.deepseek.com/v1",
+    "keyPageUrl": "https://platform.deepseek.com/api_keys",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "deepseek-chat",
+      "deepseek-reasoner"
+    ],
+    "extraFields": [],
+    "corsFriendly": true
+  },
+  {
+    "id": "xai",
+    "order": 10,
+    "name": "xAI",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.x.ai/v1",
+    "keyPageUrl": "https://console.x.ai/",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "grok-3-mini",
+      "grok-3",
+      "grok-3-fast",
+      "grok-2-latest",
+      "grok-2-vision-1212"
+    ],
+    "extraFields": [],
+    "corsFriendly": true
+  },
+  {
+    "id": "cohere",
+    "order": 11,
+    "name": "Cohere",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.cohere.ai/compatibility/v1",
+    "keyPageUrl": "https://dashboard.cohere.com/api-keys",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "command-a-03-2025",
+      "command-r-plus-08-2024",
+      "command-r-08-2024",
+      "command-r7b-12-2024"
+    ],
+    "extraFields": []
+  },
+  {
+    "id": "perplexity",
+    "order": 12,
+    "name": "Perplexity",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.perplexity.ai/orchestrator/v1",
+    "keyPageUrl": "https://www.perplexity.ai/settings/api",
+    "modelsEndpoint": "",
+    "fallbackModels": [
+      "perplexity/sonar",
+      "perplexity/sonar-pro",
+      "perplexity/sonar-reasoning-pro",
+      "sonar",
+      "sonar-pro"
+    ],
+    "extraFields": [],
+    "editableBaseUrl": true,
+    "notes": "Perplexity also offers https://api.perplexity.ai for legacy Sonar keys."
+  },
+  {
+    "id": "huggingface",
+    "order": 13,
+    "name": "Hugging Face",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://router.huggingface.co/v1",
+    "keyPageUrl": "https://huggingface.co/settings/tokens",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "meta-llama/Llama-3.3-70B-Instruct",
+      "Qwen/Qwen2.5-72B-Instruct",
+      "deepseek-ai/DeepSeek-R1",
+      "mistralai/Mistral-7B-Instruct-v0.3",
+      "google/gemma-2-9b-it"
+    ],
+    "extraFields": [],
+    "corsFriendly": true
+  },
+  {
+    "id": "deepinfra",
+    "order": 14,
+    "name": "DeepInfra",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.deepinfra.com/v1/openai",
+    "keyPageUrl": "https://deepinfra.com/dash/api_keys",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "meta-llama/Llama-3.3-70B-Instruct",
+      "Qwen/Qwen2.5-72B-Instruct",
+      "deepseek-ai/DeepSeek-V3",
+      "deepseek-ai/DeepSeek-R1",
+      "mistralai/Mistral-Small-24B-Instruct-2501"
+    ],
+    "extraFields": [],
+    "corsFriendly": true
+  },
+  {
+    "id": "cerebras",
+    "order": 15,
+    "name": "Cerebras",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.cerebras.ai/v1",
+    "keyPageUrl": "https://cloud.cerebras.ai/",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "llama-3.3-70b",
+      "llama3.1-8b",
+      "qwen-3-32b",
+      "deepseek-r1-distill-llama-70b"
+    ],
+    "extraFields": [],
+    "corsFriendly": true
+  },
+  {
+    "id": "sambanova",
+    "order": 16,
+    "name": "SambaNova",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.sambanova.ai/v1",
+    "keyPageUrl": "https://cloud.sambanova.ai/apis",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "Meta-Llama-3.3-70B-Instruct",
+      "Meta-Llama-3.1-8B-Instruct",
+      "DeepSeek-V3-0324",
+      "DeepSeek-R1",
+      "Qwen2.5-72B-Instruct"
+    ],
+    "extraFields": []
+  },
+  {
+    "id": "nvidia-nim",
+    "order": 17,
+    "name": "NVIDIA NIM",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://integrate.api.nvidia.com/v1",
+    "keyPageUrl": "https://build.nvidia.com/",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "meta/llama-3.3-70b-instruct",
+      "meta/llama-3.1-8b-instruct",
+      "nvidia/llama-3.1-nemotron-70b-instruct",
+      "deepseek-ai/deepseek-r1",
+      "mistralai/mistral-large-2-instruct"
+    ],
+    "extraFields": []
+  },
+  {
+    "id": "azure-openai",
+    "order": 18,
+    "name": "Azure OpenAI",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://{resource}.openai.azure.com/openai/deployments/{deployment}",
+    "keyPageUrl": "https://portal.azure.com/",
+    "modelsEndpoint": "",
+    "fallbackModels": [
+      "gpt-4o-mini",
+      "gpt-4o",
+      "gpt-4.1",
+      "gpt-4.1-mini"
+    ],
+    "extraFields": [
+      {
+        "key": "resource",
+        "label": "Azure resource name",
+        "placeholder": "my-openai-resource",
+        "required": true,
+        "helpText": "The subdomain before .openai.azure.com"
+      },
+      {
+        "key": "deployment",
+        "label": "Deployment name",
+        "placeholder": "gpt-4o-mini",
+        "required": true,
+        "helpText": "Your model deployment name in Azure AI Foundry"
+      },
+      {
+        "key": "apiVersion",
+        "label": "API version",
+        "placeholder": "2024-10-21",
+        "defaultValue": "2024-10-21",
+        "required": false
+      }
+    ]
+  },
+  {
+    "id": "amazon-bedrock",
+    "order": 19,
+    "name": "Amazon Bedrock",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://bedrock-runtime.{region}.amazonaws.com/openai/v1",
+    "keyPageUrl": "https://console.aws.amazon.com/bedrock/",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "anthropic.claude-3-5-sonnet-20241022-v2:0",
+      "anthropic.claude-3-5-haiku-20241022-v1:0",
+      "amazon.nova-pro-v1:0",
+      "amazon.nova-lite-v1:0",
+      "meta.llama3-3-70b-instruct-v1:0"
+    ],
+    "extraFields": [
+      {
+        "key": "region",
+        "label": "AWS region",
+        "placeholder": "us-east-1",
+        "defaultValue": "us-east-1",
+        "required": true
+      }
+    ],
+    "notes": "Uses an Amazon Bedrock API key (Bearer token) for the OpenAI-compatible runtime endpoint."
+  },
+  {
+    "id": "google-vertex",
+    "order": 20,
+    "name": "Google Vertex AI",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://aiplatform.googleapis.com/v1/projects/{project}/locations/{region}/endpoints/openapi",
+    "keyPageUrl": "https://console.cloud.google.com/vertex-ai",
+    "modelsEndpoint": "",
+    "fallbackModels": [
+      "google/gemini-2.5-flash",
+      "google/gemini-2.5-pro",
+      "google/gemini-2.0-flash-001"
+    ],
+    "extraFields": [
+      {
+        "key": "project",
+        "label": "Google Cloud project ID",
+        "placeholder": "my-gcp-project",
+        "required": true
+      },
+      {
+        "key": "region",
+        "label": "Region / location",
+        "placeholder": "us-central1",
+        "defaultValue": "us-central1",
+        "required": true
+      }
+    ],
+    "notes": "Requires a short-lived Google Cloud OAuth access token as the key."
+  },
+  {
+    "id": "cloudflare",
+    "order": 21,
+    "name": "Cloudflare Workers AI",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.cloudflare.com/client/v4/accounts/{accountId}/ai/v1",
+    "keyPageUrl": "https://dash.cloudflare.com/profile/api-tokens",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "@cf/meta/llama-3.1-8b-instruct-fast",
+      "@cf/qwen/qwen2.5-coder-32b-instruct",
+      "@cf/mistralai/mistral-small-3.1-24b-instruct",
+      "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b"
+    ],
+    "extraFields": [
+      {
+        "key": "accountId",
+        "label": "Cloudflare account ID",
+        "placeholder": "32-character account ID",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "replicate",
+    "order": 22,
+    "name": "Replicate",
+    "apiStyle": "other",
+    "baseUrl": "https://api.replicate.com/v1",
+    "keyPageUrl": "https://replicate.com/account/api-tokens",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "meta/meta-llama-3-70b-instruct",
+      "meta/meta-llama-3-8b-instruct",
+      "deepseek-ai/deepseek-r1",
+      "anthropic/claude-3.7-sonnet",
+      "openai/gpt-4o-mini"
+    ],
+    "extraFields": [],
+    "notes": "Browser requests to Replicate may be blocked by CORS."
+  },
+  {
+    "id": "novita",
+    "order": 23,
+    "name": "Novita AI",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.novita.ai/openai/v1",
+    "keyPageUrl": "https://novita.ai/settings/key-management",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "deepseek/deepseek-v3-0324",
+      "deepseek/deepseek-r1",
+      "meta-llama/llama-3.3-70b-instruct",
+      "qwen/qwen-2.5-72b-instruct",
+      "mistralai/mistral-nemo"
+    ],
+    "extraFields": []
+  },
+  {
+    "id": "hyperbolic",
+    "order": 24,
+    "name": "Hyperbolic",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.hyperbolic.ai/inference/v1",
+    "keyPageUrl": "https://app.hyperbolic.xyz/settings",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "meta-llama/Llama-3.3-70B-Instruct",
+      "deepseek-ai/DeepSeek-V3",
+      "deepseek-ai/DeepSeek-R1",
+      "Qwen/Qwen2.5-72B-Instruct",
+      "Qwen/QwQ-32B"
+    ],
+    "extraFields": []
+  },
+  {
+    "id": "nebius",
+    "order": 25,
+    "name": "Nebius AI Studio",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.studio.nebius.ai/v1",
+    "keyPageUrl": "https://studio.nebius.ai/settings/api-keys",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "meta-llama/Llama-3.3-70B-Instruct",
+      "Qwen/Qwen2.5-72B-Instruct",
+      "deepseek-ai/DeepSeek-V3",
+      "deepseek-ai/DeepSeek-R1",
+      "mistralai/Mistral-Nemo-Instruct-2407"
+    ],
+    "extraFields": []
+  },
+  {
+    "id": "moonshot",
+    "order": 26,
+    "name": "Moonshot (Kimi)",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.moonshot.ai/v1",
+    "keyPageUrl": "https://platform.moonshot.ai/console/api-keys",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "kimi-k2-0711-preview",
+      "moonshot-v1-8k",
+      "moonshot-v1-32k",
+      "moonshot-v1-128k"
+    ],
+    "extraFields": [],
+    "editableBaseUrl": true
+  },
+  {
+    "id": "dashscope",
+    "order": 27,
+    "name": "Alibaba Qwen (DashScope)",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+    "keyPageUrl": "https://dashscope.console.aliyun.com/apiKey",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "qwen-plus",
+      "qwen-turbo",
+      "qwen-max",
+      "qwen2.5-72b-instruct",
+      "qwq-32b"
+    ],
+    "extraFields": [],
+    "editableBaseUrl": true,
+    "notes": "Uses the international Singapore endpoint by default. You can switch to dashscope.aliyuncs.com below if your key is for mainland China."
+  },
+  {
+    "id": "zhipu",
+    "order": 28,
+    "name": "Zhipu / Z.ai (GLM)",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.z.ai/api/paas/v4",
+    "keyPageUrl": "https://open.bigmodel.cn/usercenter/apikeys",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "glm-4.5",
+      "glm-4.5-flash",
+      "glm-4-plus",
+      "glm-4-flash",
+      "glm-4-air"
+    ],
+    "extraFields": [],
+    "editableBaseUrl": true
+  },
+  {
+    "id": "minimax",
+    "order": 29,
+    "name": "MiniMax",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.minimax.io/v1",
+    "keyPageUrl": "https://platform.minimax.io/user-center/basic-information/interface-key",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "MiniMax-Text-01",
+      "abab6.5s-chat",
+      "MiniMax-M1"
+    ],
+    "extraFields": [],
+    "editableBaseUrl": true
+  },
+  {
+    "id": "baidu-qianfan",
+    "order": 30,
+    "name": "Baidu Qianfan",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://qianfan.baidubce.com/v2",
+    "keyPageUrl": "https://console.bce.baidu.com/qianfan/ais/console/applicationConsole/application",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "ernie-4.5-8k-preview",
+      "ernie-4.0-8k-latest",
+      "ernie-speed-128k",
+      "deepseek-v3",
+      "deepseek-r1"
+    ],
+    "extraFields": [],
+    "editableBaseUrl": true
+  },
+  {
+    "id": "tencent-hunyuan",
+    "order": 31,
+    "name": "Tencent Hunyuan",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.hunyuan.cloud.tencent.com/v1",
+    "keyPageUrl": "https://console.cloud.tencent.com/hunyuan/api-key",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "hunyuan-turbos-latest",
+      "hunyuan-turbo",
+      "hunyuan-standard",
+      "hunyuan-lite",
+      "hunyuan-t1-latest"
+    ],
+    "extraFields": []
+  },
+  {
+    "id": "volcengine",
+    "order": 32,
+    "name": "Volcengine (Doubao)",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://ark.cn-beijing.volces.com/api/v3",
+    "keyPageUrl": "https://console.volcengine.com/ark/region:ark+cn-beijing/apiKey",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "doubao-1.5-pro-32k-250115",
+      "doubao-1.5-lite-32k-250115",
+      "deepseek-v3-250324",
+      "deepseek-r1-250120"
+    ],
+    "extraFields": [],
+    "editableBaseUrl": true,
+    "notes": "In Volcengine Ark, you may need to paste your custom endpoint ID (ep-...) as a custom model ID."
+  },
+  {
+    "id": "siliconflow",
+    "order": 33,
+    "name": "SiliconFlow",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.siliconflow.com/v1",
+    "keyPageUrl": "https://cloud.siliconflow.com/account/ak",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "deepseek-ai/DeepSeek-V3",
+      "deepseek-ai/DeepSeek-R1",
+      "Qwen/Qwen2.5-72B-Instruct",
+      "Qwen/Qwen2.5-7B-Instruct",
+      "meta-llama/Llama-3.3-70B-Instruct"
+    ],
+    "extraFields": []
+  },
+  {
+    "id": "ai21",
+    "order": 34,
+    "name": "AI21 Labs",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.ai21.com/studio/v1",
+    "keyPageUrl": "https://studio.ai21.com/account/api-key",
+    "modelsEndpoint": "",
+    "fallbackModels": [
+      "jamba-large-1.7",
+      "jamba-mini-1.7",
+      "jamba-large",
+      "jamba-mini"
+    ],
+    "extraFields": []
+  },
+  {
+    "id": "reka",
+    "order": 35,
+    "name": "Reka",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.reka.ai/v1",
+    "keyPageUrl": "https://platform.reka.ai/api-keys",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "reka-flash",
+      "reka-core",
+      "reka-edge"
+    ],
+    "extraFields": []
+  },
+  {
+    "id": "github-models",
+    "order": 36,
+    "name": "GitHub Models",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://models.inference.ai.azure.com",
+    "keyPageUrl": "https://github.com/settings/tokens",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "gpt-4o-mini",
+      "gpt-4o",
+      "Llama-3.3-70B-Instruct",
+      "Mistral-Small-3.1",
+      "DeepSeek-R1",
+      "Phi-4"
+    ],
+    "extraFields": [],
+    "editableBaseUrl": true,
+    "notes": "Use a GitHub Personal Access Token with models:read permission."
+  },
+  {
+    "id": "vercel-ai-gateway",
+    "order": 37,
+    "name": "Vercel AI Gateway",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://ai-gateway.vercel.sh/v1",
+    "keyPageUrl": "https://vercel.com/dashboard",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "openai/gpt-4o-mini",
+      "anthropic/claude-sonnet-4",
+      "google/gemini-2.5-flash",
+      "xai/grok-3-mini"
+    ],
+    "extraFields": []
+  },
+  {
+    "id": "portkey",
+    "order": 38,
+    "name": "Portkey",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.portkey.ai/v1",
+    "keyPageUrl": "https://app.portkey.ai/api-keys",
+    "modelsEndpoint": "",
+    "fallbackModels": [
+      "gpt-4o-mini",
+      "gpt-4o",
+      "claude-3-5-sonnet-latest",
+      "gemini-2.5-flash"
+    ],
+    "extraFields": [
+      {
+        "key": "virtualKey",
+        "label": "Portkey virtual key (optional)",
+        "placeholder": "vk-...",
+        "required": false,
+        "helpText": "If your Portkey gateway routes via a Virtual Key"
+      }
+    ]
+  },
+  {
+    "id": "helicone",
+    "order": 39,
+    "name": "Helicone",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://ai-gateway.helicone.ai/v1",
+    "keyPageUrl": "https://us.helicone.ai/settings/api-keys",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "gpt-4o-mini",
+      "gpt-4o",
+      "claude-3.5-sonnet",
+      "gemini-2.5-flash"
+    ],
+    "extraFields": []
+  },
+  {
+    "id": "featherless",
+    "order": 40,
+    "name": "Featherless AI",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.featherless.ai/v1",
+    "keyPageUrl": "https://featherless.ai/account/api-keys",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "Qwen/Qwen2.5-72B-Instruct",
+      "Qwen/Qwen2.5-7B-Instruct",
+      "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "mistralai/Mistral-Small-24B-Instruct-2501"
+    ],
+    "extraFields": []
+  },
+  {
+    "id": "parasail",
+    "order": 41,
+    "name": "Parasail",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.parasail.io/v1",
+    "keyPageUrl": "https://www.parasail.io/",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "parasail-deepseek-r1",
+      "parasail-llama-3.3-70b-instruct",
+      "parasail-qwen2.5-72b-instruct"
+    ],
+    "extraFields": [],
+    "unverified": true,
+    "editableBaseUrl": true
+  },
+  {
+    "id": "chutes",
+    "order": 42,
+    "name": "Chutes",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://llm.chutes.ai/v1",
+    "keyPageUrl": "https://chutes.ai/app",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "deepseek-ai/DeepSeek-V3-0324",
+      "deepseek-ai/DeepSeek-R1",
+      "Qwen/Qwen2.5-72B-Instruct"
+    ],
+    "extraFields": []
+  },
+  {
+    "id": "scaleway",
+    "order": 43,
+    "name": "Scaleway",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://api.scaleway.ai/v1",
+    "keyPageUrl": "https://console.scaleway.com/iam/api-keys",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "llama-3.3-70b-instruct",
+      "llama-3.1-8b-instruct",
+      "mistral-small-3.1-24b-instruct-2503",
+      "qwen2.5-coder-32b-instruct",
+      "deepseek-r1-distill-llama-70b"
+    ],
+    "extraFields": []
+  },
+  {
+    "id": "ovhcloud",
+    "order": 44,
+    "name": "OVHcloud AI Endpoints",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+    "keyPageUrl": "https://endpoints.ai.cloud.ovh.net/",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "Meta-Llama-3_3-70B-Instruct",
+      "Llama-3.1-8B-Instruct",
+      "Mistral-Small-3.1-24B-Instruct-2503",
+      "Qwen2.5-Coder-32B-Instruct"
+    ],
+    "extraFields": []
+  },
+  {
+    "id": "ibm-watsonx",
+    "order": 45,
+    "name": "IBM watsonx",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://{region}.ml.cloud.ibm.com/ml/gateway/v1",
+    "keyPageUrl": "https://cloud.ibm.com/iam/apikeys",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "ibm/granite-3-8b-instruct",
+      "meta-llama/llama-3-3-70b-instruct",
+      "mistralai/mistral-large"
+    ],
+    "extraFields": [
+      {
+        "key": "projectId",
+        "label": "watsonx Project ID",
+        "placeholder": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+        "required": true
+      },
+      {
+        "key": "region",
+        "label": "IBM Cloud region",
+        "placeholder": "us-south",
+        "defaultValue": "us-south",
+        "required": true
+      }
+    ],
+    "unverified": true,
+    "editableBaseUrl": true,
+    "notes": "Requires an IBM Cloud IAM bearer token and watsonx Model Gateway."
+  },
+  {
+    "id": "oracle-oci",
+    "order": 46,
+    "name": "Oracle OCI Generative AI",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://inference.generativeai.{region}.oci.oraclecloud.com/openai/v1",
+    "keyPageUrl": "https://cloud.oracle.com/",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "meta.llama-3.3-70b-instruct",
+      "cohere.command-r-plus-08-2024",
+      "xai.grok-3"
+    ],
+    "extraFields": [
+      {
+        "key": "compartmentId",
+        "label": "OCI Compartment OCID",
+        "placeholder": "ocid1.compartment.oc1...",
+        "required": true
+      },
+      {
+        "key": "region",
+        "label": "OCI region",
+        "placeholder": "us-chicago-1",
+        "defaultValue": "us-chicago-1",
+        "required": true
+      }
+    ],
+    "unverified": true,
+    "editableBaseUrl": true,
+    "notes": "Uses OCI Generative AI OpenAI-compatible API key."
+  },
+  {
+    "id": "databricks",
+    "order": 47,
+    "name": "Databricks",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://{workspaceUrl}/serving-endpoints",
+    "keyPageUrl": "https://docs.databricks.com/en/dev-tools/auth/pat.html",
+    "modelsEndpoint": "",
+    "fallbackModels": [
+      "databricks-meta-llama-3-3-70b-instruct",
+      "databricks-claude-3-7-sonnet",
+      "databricks-dbrx-instruct"
+    ],
+    "extraFields": [
+      {
+        "key": "workspaceUrl",
+        "label": "Databricks workspace host",
+        "placeholder": "dbc-xxxxx.cloud.databricks.com",
+        "required": true,
+        "helpText": "Your workspace domain without https://"
+      }
+    ],
+    "editableBaseUrl": true
+  },
+  {
+    "id": "snowflake-cortex",
+    "order": 48,
+    "name": "Snowflake Cortex",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "https://{account}.snowflakecomputing.com/api/v2/cortex/v1",
+    "keyPageUrl": "https://docs.snowflake.com/en/user-guide/programmatic-access-tokens",
+    "modelsEndpoint": "",
+    "fallbackModels": [
+      "claude-3-7-sonnet",
+      "llama3.3-70b",
+      "mistral-large2",
+      "deepseek-r1"
+    ],
+    "extraFields": [
+      {
+        "key": "account",
+        "label": "Snowflake account identifier",
+        "placeholder": "orgname-accountname",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "ollama",
+    "order": 49,
+    "name": "Ollama (local)",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "http://localhost:11434/v1",
+    "keyPageUrl": "https://ollama.com/",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "llama3.2",
+      "llama3.1",
+      "qwen2.5:7b",
+      "gemma3:4b",
+      "mistral",
+      "deepseek-r1:8b"
+    ],
+    "extraFields": [],
+    "isLocal": true,
+    "editableBaseUrl": true,
+    "notes": "Runs on your own computer with no API key. If your browser blocks localhost, start Ollama with OLLAMA_ORIGINS=*."
+  },
+  {
+    "id": "lm-studio",
+    "order": 50,
+    "name": "LM Studio (local)",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "http://localhost:1234/v1",
+    "keyPageUrl": "https://lmstudio.ai/",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "local-model",
+      "qwen2.5-7b-instruct",
+      "llama-3.2-3b-instruct",
+      "gemma-3-4b-it"
+    ],
+    "extraFields": [],
+    "isLocal": true,
+    "editableBaseUrl": true,
+    "notes": "Runs on your own computer with no API key. Turn on 'Enable CORS' inside LM Studio Local Server settings."
+  },
+  {
+    "id": "custom",
+    "order": 51,
+    "name": "Custom OpenAI-compatible endpoint",
+    "apiStyle": "openai-compatible",
+    "baseUrl": "",
+    "keyPageUrl": "",
+    "modelsEndpoint": "/models",
+    "fallbackModels": [
+      "gpt-4o-mini",
+      "llama-3.3-70b-instruct"
+    ],
+    "extraFields": [],
+    "editableBaseUrl": true,
+    "notes": "Enter any OpenAI-compatible base URL (ending in /v1)."
+  }
+]
